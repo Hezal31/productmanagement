@@ -1,0 +1,218 @@
+
+/* =========================
+   GLOBAL RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #292929;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+}
+
+.app {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+h1 {
+  font-size: 32px;
+  color: #292929;
+  margin-bottom: 35px;
+}
+
+.subtitle {
+  font-size: 19px;
+  color: #777777;
+  margin-bottom: 30px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 12px 22px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  opacity: 0.85;
+}
+
+.fetch-btn {
+  background-color: #dceeff;
+  color: #1685dc;
+}
+
+.add-btn {
+  background-color: #dcf5e5;
+  color: #26965a;
+}
+
+.update-btn {
+  background-color: #ffe6d6;
+  color: #d36b32;
+}
+
+.delete-btn {
+  background-color: #ffdddd;
+  color: #e34c55;
+}
+
+/* =========================
+   MESSAGE
+========================= */
+
+.message {
+  font-size: 20px;
+  font-weight: 500;
+  color: #26965a;
+  margin: 25px 0 30px;
+}
+
+/* =========================
+   PRODUCT LIST
+========================= */
+
+h2 {
+  font-size: 27px;
+  color: #292929;
+  margin-bottom: 25px;
+}
+
+.product-list {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-top: 1px solid #dddddd;
+}
+
+/* =========================
+   PRODUCT CARDS
+========================= */
+
+.product-card {
+  width: 100%;
+  padding: 20px 25px;
+  text-align: center;
+  border-bottom: 1px solid #dddddd;
+  background-color: #ffffff;
+  transition: background-color 0.3s ease;
+}
+
+.product-card:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+.product-card:hover {
+  background-color: #f1f3f5;
+}
+
+.product-card p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* =========================
+   EMPTY MESSAGE
+========================= */
+
+.empty-message {
+  padding: 25px;
+  color: #777777;
+  font-size: 17px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 600px) {
+  #root {
+    padding: 20px 10px;
+  }
+
+  .app {
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 25px;
+    margin-bottom: 25px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .button-group {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  button {
+    width: 85%;
+  }
+
+  h2 {
+    font-size: 23px;
+  }
+
+  .product-list {
+    width: 100%;
+  }
+
+  .product-card {
+    padding: 15px 10px;
+  }
+
+  .product-card p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+}
